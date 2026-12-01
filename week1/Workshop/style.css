@@ -1,0 +1,422 @@
+/* =========================================
+   1. RESET & MINIMAL BASE STYLES
+   ========================================= */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    color: #222629;
+    background-color: #f8f9fa;
+}
+
+img, video {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 4px;
+}
+
+audio {
+    width: 100%;
+    margin-top: 0.75rem;
+}
+
+a {
+    color: #1d4ed8;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    width: 92%;
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+/* =========================================
+   2. HEADER & NAVIGATION (FLEXBOX)
+   ========================================= */
+.site-header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 1rem 0;
+}
+
+.header-flex {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.brand h1 {
+    font-size: 1.5rem;
+    color: #0f172a;
+    letter-spacing: -0.5px;
+}
+
+.brand p {
+    font-size: 0.85rem;
+    color: #64748b;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.nav-list a {
+    color: #334155;
+    font-weight: 500;
+    font-size: 0.95rem;
+    padding: 0.35rem 0.5rem;
+    border-radius: 4px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-list a:hover {
+    background-color: #eff6ff;
+    color: #1d4ed8;
+    text-decoration: none;
+}
+
+/* =========================================
+   3. INTRO BANNER
+   ========================================= */
+.intro-banner {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 2.5rem 0;
+    margin-bottom: 2rem;
+}
+
+.intro-banner h2 {
+    font-size: 1.75rem;
+    color: #0f172a;
+    margin-bottom: 0.5rem;
+}
+
+.intro-banner p {
+    color: #475569;
+    max-width: 680px;
+}
+
+/* =========================================
+   4. MAIN PAGE LAYOUT (CSS GRID)
+   ========================================= */
+.page-grid {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 2rem;
+    align-items: start;
+    margin-bottom: 3rem;
+}
+
+.content-section {
+    margin-bottom: 2.75rem;
+}
+
+.content-section h2 {
+    font-size: 1.35rem;
+    color: #0f172a;
+    margin-bottom: 0.25rem;
+}
+
+.section-desc {
+    color: #64748b;
+    font-size: 0.95rem;
+    margin-bottom: 1.25rem;
+}
+
+/* =========================================
+   5. COURSE MODULES (CSS GRID + SPANNING)
+   ========================================= */
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+}
+
+/* Spans across both columns on desktop */
+.featured-card {
+    grid-column: 1 / -1;
+}
+
+.card {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 1.25rem;
+    transition: border-color 0.2s ease;
+}
+
+.card:hover {
+    border-color: #94a3b8;
+}
+
+.tag {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #1d4ed8;
+    background-color: #eff6ff;
+    padding: 0.2rem 0.55rem;
+    border-radius: 4px;
+    margin-bottom: 0.65rem;
+}
+
+.card h3 {
+    font-size: 1.15rem;
+    color: #0f172a;
+    margin-bottom: 0.5rem;
+}
+
+.card p {
+    font-size: 0.92rem;
+    color: #475569;
+    margin-bottom: 1rem;
+}
+
+.card-figure {
+    margin: 1rem 0;
+}
+
+.card-figure figcaption {
+    font-size: 0.82rem;
+    color: #64748b;
+    margin-top: 0.45rem;
+}
+
+.card-img {
+    height: 170px;
+    width: 100%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+}
+
+.btn-link {
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+/* =========================================
+   6. MULTIMEDIA & STUDY GUIDES (FLEXBOX)
+   ========================================= */
+.media-flex {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.media-box {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 1.25rem;
+}
+
+.media-box h3 {
+    font-size: 1.05rem;
+    margin-bottom: 0.35rem;
+}
+
+.media-box p {
+    font-size: 0.9rem;
+    color: #475569;
+    margin-bottom: 0.85rem;
+}
+
+.resource-flex {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.resource-item {
+    flex: 1 1 220px;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 1.15rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.resource-item h3 {
+    font-size: 1rem;
+    margin-bottom: 0.4rem;
+}
+
+.resource-item p {
+    font-size: 0.88rem;
+    color: #475569;
+    margin-bottom: 1rem;
+}
+
+.btn-outline {
+    display: inline-block;
+    align-self: flex-start;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #0f172a;
+    border: 1px solid #cbd5e1;
+    padding: 0.4rem 0.8rem;
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+}
+
+.btn-outline:hover {
+    background-color: #f1f5f9;
+    text-decoration: none;
+}
+
+/* =========================================
+   7. SIDEBAR
+   ========================================= */
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.sidebar-block {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 1.25rem;
+}
+
+.sidebar-block h3 {
+    font-size: 1.05rem;
+    color: #0f172a;
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 0.5rem;
+    margin-bottom: 0.85rem;
+}
+
+.notice-list, .link-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+}
+
+.notice-list li strong {
+    display: block;
+    font-size: 0.9rem;
+    color: #1e293b;
+}
+
+.notice-list li span {
+    font-size: 0.85rem;
+    color: #64748b;
+}
+
+.link-list a {
+    font-size: 0.9rem;
+}
+
+/* =========================================
+   8. FOOTER (CSS GRID)
+   ========================================= */
+.site-footer {
+    background-color: #ffffff;
+    border-top: 1px solid #e2e8f0;
+    padding-top: 2rem;
+    color: #475569;
+    font-size: 0.9rem;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 2rem;
+    padding-bottom: 2rem;
+}
+
+.site-footer h4 {
+    color: #0f172a;
+    margin-bottom: 0.6rem;
+    font-size: 1rem;
+}
+
+.site-footer ul {
+    list-style: none;
+}
+
+.site-footer li {
+    margin-bottom: 0.35rem;
+}
+
+.footer-bottom {
+    border-top: 1px solid #e2e8f0;
+    text-align: center;
+    padding: 1rem 0;
+    font-size: 0.82rem;
+    color: #64748b;
+}
+
+/* =========================================
+   9. RESPONSIVE MEDIA QUERIES
+   ========================================= */
+
+/* Tablet View (900px and below) */
+@media (max-width: 900px) {
+    .page-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* Mobile View (600px and below) */
+@media (max-width: 600px) {
+    .header-flex {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nav-list {
+        justify-content: flex-start;
+        gap: 0.75rem;
+    }
+
+    .course-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .intro-banner {
+        padding: 1.75rem 0;
+    }
+
+    .intro-banner h2 {
+        font-size: 1.4rem;
+    }
+}
